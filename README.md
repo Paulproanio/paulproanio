@@ -14,3 +14,12 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+# Paul Proaño
+* Desarrollador de Software
+* Ingeneiro de Software
+## Tecnologias usada
+* Git GitHub
+
+
+[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=paulproanio)](https://git.io/streak-stats)
