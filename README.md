@@ -19,7 +19,6 @@ Here are some ideas to get you started:
 * Desarrollador de Software
 * Ingeneiro de Software
 ## Tecnologias usada
-* Git GitHub
+* Vue.js React, .NET COre, JAva SpringBoot
 
-
-[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=paulproanio)](https://git.io/streak-stats)
+[![GitHub Streak](https://streak-stats.demolab.com?user=Paulproanio&theme=merko)](https://git.io/streak-stats)
