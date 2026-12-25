@@ -1,6 +1,6 @@
-## Hi there 👋
 
-<!--
+
+<!--## Hi there 👋
 **Paulproanio/paulproanio** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 Here are some ideas to get you started:
@@ -18,6 +18,7 @@ Here are some ideas to get you started:
 # Paul Proaño
 * Desarrollador de Software
 * Ingeneiro de Software
+* Postgrado Arquitectura de Software
 ## Tecnologias usada
 * Vue.js React, .NET Core, Java SpringBoot
 
