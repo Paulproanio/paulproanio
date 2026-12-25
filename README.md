@@ -19,6 +19,6 @@ Here are some ideas to get you started:
 * Desarrollador de Software
 * Ingeneiro de Software
 ## Tecnologias usada
-* Vue.js React, .NET COre, JAva SpringBoot
+* Vue.js React, .NET Core, Java SpringBoot
 
 [![GitHub Streak](https://streak-stats.demolab.com?user=Paulproanio&theme=merko)](https://git.io/streak-stats)
